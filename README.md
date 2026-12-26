@@ -1,25 +1,44 @@
-# 🎓 My Certifications & Professional Training
 
-A collection of my certifications and professional training experiences in Artificial Intelligence, Machine Learning and emerging technologies.
+🎓 Certifications & Professional Training
 
-## 🤖 Artificial Intelligence & Machine Learning
-
-### 1. IIT Palakkad – AI & ML Internship
-
-**5-Day Internship Programme on Artificial Intelligence & Machine Learning**
-
-- **Organization:** IIT Palakkad Technology Innovation Hub Foundation (IPTIF)
-- **Duration:** 14–18 December 2026
-- **Location:** IIT Palakkad Campus
-
-**Key Learning Areas:**
-- AI and ML fundamentals
-- Data preprocessing
-- Model development and evaluation
-- Deployment of AI/ML models on embedded hardware platforms
-
-📄 **Certificate:** [View IIT Palakkad Internship Certificate](./IIT-Palakkad-AI-ML-Internship.png.jpeg)
+A collection of my certifications, internships, and professional learning experiences in Artificial Intelligence, Machine Learning, and emerging technologies.
 
 ---
 
-*Continuously learning and exploring the possibilities of Artificial Intelligence and Machine Learning.*
+🤖 Artificial Intelligence & Machine Learning
+
+01. IIT Palakkad – AI & ML Internship
+
+5-Day Internship Programme on Artificial Intelligence & Machine Learning
+
+Details| Information
+Organization| IIT Palakkad Technology iHub Foundation (IPTIF)
+Programme| AI & ML Internship
+Duration| 14–18 December 2026
+Location| IIT Palakkad Campus
+
+Key Learning Areas
+
+- Artificial Intelligence and Machine Learning Fundamentals
+- Data Preprocessing
+- Machine Learning Model Development
+- Model Evaluation
+- AI/ML Deployment on Embedded Hardware Platforms
+
+Certificate
+
+"📄 View IIT Palakkad Internship Certificate" (./IIT-Palakkad-AI-ML-Internship.png.jpeg)
+
+"IIT Palakkad AI & ML Internship Certificate" (./IIT-Palakkad-AI-ML-Internship.png.jpeg)
+
+---
+
+🌱 Continuous Learning
+
+I believe in continuous learning, exploring emerging technologies, and developing practical skills through hands-on experiences.
+
+My goal is to strengthen my knowledge in AI and ML and build solutions that address real-world problems.
+
+---
+
+Learning. Building. Innovating. 🚀
