@@ -1,4 +1,3 @@
-
 🎓 Certifications & Professional Training
 
 A collection of my certifications, internships, and professional learning experiences in Artificial Intelligence, Machine Learning, and emerging technologies.
@@ -25,9 +24,9 @@ Key Learning Areas
 - Model Evaluation
 - AI/ML Deployment on Embedded Hardware Platforms
 
-Certificate
+📄 Certificate
 
-"📄 View IIT Palakkad Internship Certificate" (./IIT-Palakkad-AI-ML-Internship.png.jpeg)
+"View IIT Palakkad Internship Certificate" (./IIT-Palakkad-AI-ML-Internship.png.jpeg)
 
 "IIT Palakkad AI & ML Internship Certificate" (./IIT-Palakkad-AI-ML-Internship.png.jpeg)
 
